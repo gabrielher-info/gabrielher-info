@@ -1,16 +1,30 @@
-## Hi there 👋
+# ¡Hola! Soy Gabriel 👋
 
-<!--
-**gabrielher-info/gabrielher-info** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+¡Bienvenido a mi perfil de GitHub! Soy un apasionado del **Diseño Web** y el **Marketing Digital**, enfocado en conectar la estrategia visual con interfaces interactivas, funcionales y optimizadas. 
 
-Here are some ideas to get you started:
+Me especializo en crear experiencias digitales atractivas que no solo se vean bien, sino que también conviertan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Mis Herramientas y Tecnologías
+
+#### **Diseño & UI/UX**
+* 🎨 Figma / Adobe Creative Cloud (Photoshop, Illustrator, Premiere)
+* 📐 Prototipado, sistemas de diseño y arquitectura de información
+
+#### **Desarrollo Web & CMS**
+* 🌐 WordPress (Especialista en Divi, Elementor y optimización web)
+* 💻 HTML5 / CSS3 / JavaScript básico
+
+---
+
+### 📈 En qué me enfoco
+* 🎯 Diseño de landing pages orientadas a conversión y embudos de marketing.
+* 🖌️ Maquetación web responsive y optimización de rendimiento (WPO).
+* 🚀 Estrategia digital y branding interactivo.
+
+---
+
+### 🔗 Conectemos
+* 💼 [Mi LinkedIn](https://www.linkedin.com/in/gabriel-herrera-moreno/)
+* 🎨 [Mi Portafolio](https://gabrielher.com/)
